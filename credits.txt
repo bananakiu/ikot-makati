@@ -1,6 +1,6 @@
 IKOT MAKATI
 A weekend in the city. A browser game by Leandre Kiu.
-https://bananakiu.github.io/ikot-makati/
+https://play.leandrekiu.com/ikot-makati/
 
 Original Three.js city scenes, animated residents and vehicles. Fictional dialogue and synthetic voices.
 Original music — Pauwi, Sa Lilim and Linggo. Captured in the game.
@@ -22,7 +22,7 @@ Local origin 14.557 N, 121.020 E. Plan coordinates in meters east and south.
 Bounds [west, north, east, south] = [-1140,-995,1120,1035]
 The model contains approximations and fictional details. For game use only.
 
-Download the geographic database at https://bananakiu.github.io/ikot-makati/map-data.zip
+Download the geographic database at https://play.leandrekiu.com/ikot-makati/map-data.zip
 
 Map data © OpenStreetMap contributors. https://www.openstreetmap.org/copyright
 The geographic database is licensed under ODbL 1.0. https://opendatacommons.org/licenses/odbl/1-0/
