@@ -3,7 +3,7 @@ A weekend in the city. A browser game by Leandre Kiu.
 https://play.leandrekiu.com/ikot-makati/
 
 Original Three.js city scenes, animated residents and vehicles. Fictional dialogue and synthetic voices.
-Original music — Pauwi, Sa Lilim and Linggo. Captured in the game.
+Original music — Pauwi, Sa Lilim, Huling Mesa and Linggo. Captured in the game.
 The two weekend markets are open together in this fictional visit. Heights, storefronts, street access and transport are approximate.
 No Google Maps or Street View imagery is distributed in the game.
 
